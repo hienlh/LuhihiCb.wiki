@@ -3,6 +3,7 @@ SSH(Secure Shell) là một giao thức mạng dùng để thiết lập kết n
 Khi làm việc với git, ssh sẽ giúp ta trong 2 việc:<br />
 1. Bảo mật các kết nối của mình với server.<br />
 2. Không phải nhập mật khẩu mỗi lần push code.<br />
+
 Trong Git, nếu bạn sử dụng giao thức HTTPS để truyền tải dữ liệu giữa server và client thì mỗi lần bạn pull hay push đều cần phải nhập lại email và mật khẩu GitHub, vì vậ để bảo mật và nhanh chóng mình khuyên các bạn nên dùng giao thức SSH.<br />
 
 # Cơ chế làm việc
